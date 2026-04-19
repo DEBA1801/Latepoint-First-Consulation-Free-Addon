@@ -1,4 +1,4 @@
-# Respira Swiss LatePoint First Consultation Free
+# LatePoint First Consultation Free
 
 Custom WordPress addon for LatePoint that automatically makes the first eligible consultation free for each customer.
 
